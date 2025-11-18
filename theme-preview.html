@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Theme Preview - Resume Matcher</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .color-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px;
+        }
+        .color-card {
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid var(--border);
+        }
+        .color-sample {
+            width: 100%;
+            height: 50px;
+            border-radius: 8px;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .primary-sample { background: var(--primary); color: var(--primary-foreground); }
+        .secondary-sample { background: var(--secondary); color: var(--secondary-foreground); }
+        .accent-sample { background: var(--accent); color: var(--accent-foreground); }
+        .background-sample { background: var(--background); color: var(--foreground); border: 1px solid var(--border); }
+        .card-sample { background: var(--card-background); color: var(--card-foreground); border: 1px solid var(--border); }
+        .muted-sample { background: var(--muted); color: var(--muted-foreground); }
+        .destructive-sample { background: var(--destructive); color: var(--destructive-foreground); }
+        .sidebar-sample { background: var(--sidebar-background); color: var(--sidebar-foreground); }
+        .chart1-sample { background: var(--chart-1); color: white; }
+        .chart2-sample { background: var(--chart-2); color: white; }
+        .chart3-sample { background: var(--chart-3); color: var(--foreground); }
+        .chart4-sample { background: var(--chart-4); color: var(--foreground); }
+        .chart5-sample { background: var(--chart-5); color: var(--foreground); }
+    </style>
+</head>
+<body class="landing-page">
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🎨 Resume Matcher - Color Theme Preview</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.php" class="btn btn-outline">Back to Home</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div style="padding: 40px 20px; background: var(--background);">
+        <div class="container" style="max-width: 1200px; margin: 0 auto;">
+            <h1 style="text-align: center; color: var(--primary); margin-bottom: 40px;">
+                Your Custom Color Theme Implementation
+            </h1>
+            
+            <div class="color-showcase">
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Primary Colors</h3>
+                    <div class="color-sample primary-sample">#ff00c8 Primary</div>
+                    <p>Used for main buttons, headers, and brand elements</p>
+                </div>
+                
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Secondary Colors</h3>
+                    <div class="color-sample secondary-sample">#f0f0ff Secondary</div>
+                    <p>Used for secondary elements and backgrounds</p>
+                </div>
+                
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Accent Colors</h3>
+                    <div class="color-sample accent-sample">#00ffcc Accent</div>
+                    <p>Used for highlights and special elements</p>
+                </div>
+                
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Base Colors</h3>
+                    <div class="color-sample background-sample">#f8f9fa Background</div>
+                    <div class="color-sample card-sample">#ffffff Card</div>
+                </div>
+                
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Muted & Sidebar</h3>
+                    <div class="color-sample muted-sample">#f0f0ff Muted</div>
+                    <div class="color-sample sidebar-sample">#f0f0ff Sidebar</div>
+                </div>
+                
+                <div class="card color-card">
+                    <h3 style="color: var(--primary);">Destructive</h3>
+                    <div class="color-sample destructive-sample">#ff3d00 Destructive</div>
+                    <p>Used for delete buttons and error states</p>
+                </div>
+            </div>
+            
+            <h2 style="text-align: center; color: var(--primary); margin: 40px 0 20px;">Chart Colors</h2>
+            <div class="color-showcase">
+                <div class="card color-card">
+                    <div class="color-sample chart1-sample">#ff00c8 Chart 1</div>
+                    <div class="color-sample chart2-sample">#9000ff Chart 2</div>
+                    <div class="color-sample chart3-sample">#00e5ff Chart 3</div>
+                    <div class="color-sample chart4-sample">#00ffcc Chart 4</div>
+                    <div class="color-sample chart5-sample">#ffe600 Chart 5</div>
+                </div>
+            </div>
+            
+            <h2 style="text-align: center; color: var(--primary); margin: 40px 0 20px;">Interactive Elements</h2>
+            <div style="text-align: center; margin: 30px 0;">
+                <button class="btn btn-primary" style="margin: 5px;">Primary Button</button>
+                <button class="btn btn-secondary" style="margin: 5px;">Secondary Button</button>
+                <button class="btn btn-outline" style="margin: 5px;">Outline Button</button>
+                <button class="btn btn-info" style="margin: 5px;">Info Button</button>
+                <button class="btn btn-danger" style="margin: 5px;">Danger Button</button>
+            </div>
+            
+            <div style="max-width: 400px; margin: 30px auto;">
+                <div class="form-group">
+                    <label>Sample Input Field</label>
+                    <input type="text" placeholder="Focus me to see ring color!" style="border: 2px solid var(--border);">
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin: 40px 0;">
+                <div class="alert alert-success" style="max-width: 500px; margin: 10px auto;">
+                    ✅ Success: Your color theme is perfectly implemented!
+                </div>
+                <div class="alert alert-error" style="max-width: 500px; margin: 10px auto;">
+                    ⚠️ Error: This is how error messages will look with your theme
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin: 30px 0;">
+                <span class="score-badge score-high">85% High Score</span>
+                <span class="score-badge score-medium">65% Medium Score</span>
+                <span class="score-badge score-low">35% Low Score</span>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Resume Matcher System - Color Theme Successfully Applied!</p>
+        </div>
+    </footer>
+</body>
+</html>

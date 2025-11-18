@@ -1,0 +1,77 @@
+SARAH JOHNSON
+Full Stack Developer
+sarah.johnson@email.com | (555) 987-6543
+LinkedIn: linkedin.com/in/sarahjohnson
+
+SUMMARY
+Detail-oriented Full Stack Developer with 3+ years of experience in web development.
+Expertise in JavaScript ecosystem and modern web technologies. Strong foundation in
+both front-end and back-end development with a focus on user experience.
+
+SKILLS
+Programming: JavaScript, TypeScript, Python, HTML5, CSS3
+Front-End: React, Angular, Vue.js, Bootstrap, Tailwind CSS
+Back-End: Node.js, Express, Django, Flask
+Database: MySQL, PostgreSQL, MongoDB
+DevOps: Docker, Kubernetes, Git, GitHub, CI/CD
+Cloud: AWS, Azure, Google Cloud Platform
+Testing: Jest, Mocha, Pytest, Selenium
+Other: REST API, GraphQL, Microservices, Agile Scrum
+
+WORK EXPERIENCE
+
+Full Stack Developer | Innovation Labs | Jan 2022 - Present
+• Designed and developed responsive web applications using React and Node.js
+• Created RESTful APIs handling 50K+ daily active users
+• Optimized database queries in PostgreSQL resulting in 35% faster load times
+• Implemented automated testing with Jest achieving 85% code coverage
+• Collaborated with UI/UX team to improve user interface design
+• Deployed applications on AWS using Docker containers
+
+Junior Web Developer | StartUp Tech Co. | Jun 2020 - Dec 2021
+• Developed front-end components using HTML, CSS, and JavaScript
+• Built back-end services with Python and Flask
+• Integrated third-party APIs for payment processing and analytics
+• Maintained MySQL databases and wrote complex SQL queries
+• Participated in daily stand-ups and sprint planning (Agile methodology)
+• Used Git for version control and code collaboration
+
+EDUCATION
+
+Bachelor's Degree in Software Engineering
+State University | 2016 - 2020
+Graduated with Honors
+
+CERTIFICATIONS
+• Full Stack Web Development - FreeCodeCamp
+• JavaScript Algorithms and Data Structures
+• AWS Cloud Practitioner
+
+PROJECTS
+
+Social Media Dashboard
+- Real-time analytics dashboard using React, Node.js, and MongoDB
+- Implemented WebSocket for live updates
+- Deployed on AWS with Docker and Kubernetes
+
+Recipe Sharing Platform
+- Built with Django (Python), PostgreSQL, and React
+- Features include user authentication, search, and rating system
+- Implemented RESTful API with comprehensive documentation
+
+Personal Portfolio Website
+- Responsive design using HTML, CSS, JavaScript
+- Integrated with GitHub API to showcase projects
+- Optimized for SEO and performance
+
+ACHIEVEMENTS
+• Improved application performance by 45% through code optimization
+• Mentored 2 junior developers in best practices
+• Contributed to 5+ open-source projects on GitHub
+• Speaker at local JavaScript meetup (2023)
+
+LANGUAGES
+English (Native), Spanish (Conversational)
+
+INTERESTS
+Open source contribution, Technical blogging, Hackathons, Learning new technologies

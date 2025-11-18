@@ -1,0 +1,60 @@
+JOHN DOE
+Senior Software Developer
+Email: john.doe@email.com | Phone: (555) 123-4567
+Location: New York, NY
+
+PROFESSIONAL SUMMARY
+Highly skilled software developer with 5 years of experience in full-stack development. 
+Proficient in Python, JavaScript, and SQL with a strong background in building scalable 
+web applications. Passionate about clean code and best practices.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, JavaScript, HTML, CSS, Java
+- Frameworks: Django, Flask, React, Node.js, Express
+- Databases: MySQL, PostgreSQL, MongoDB, Redis
+- Tools & Technologies: Git, Docker, Jenkins, AWS, REST API
+- Methodologies: Agile, Scrum, Test-Driven Development
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Developer | Tech Solutions Inc. | 2021 - Present
+- Developed and maintained multiple web applications using Python and Django
+- Implemented RESTful APIs serving over 100,000 requests daily
+- Worked with SQL databases to optimize query performance by 40%
+- Collaborated with cross-functional teams in Agile environment
+- Wrote comprehensive unit tests achieving 90% code coverage
+
+Software Developer | Digital Innovations LLC | 2019 - 2021
+- Built responsive front-end interfaces using HTML, CSS, JavaScript, and React
+- Integrated third-party APIs and payment gateways
+- Participated in code reviews and maintained Git version control
+- Deployed applications to AWS cloud infrastructure
+- Implemented CI/CD pipelines using Jenkins
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Technology | 2015 - 2019
+GPA: 3.8/4.0
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate
+- Python Professional Certificate
+- Agile Scrum Master Certification
+
+PROJECTS
+
+E-Commerce Platform
+- Built full-stack e-commerce application using Django and React
+- Implemented secure payment processing and user authentication
+- Technologies: Python, JavaScript, PostgreSQL, Docker
+
+Task Management System
+- Developed REST API for task management with real-time updates
+- Technologies: Node.js, Express, MongoDB, WebSocket
+
+ADDITIONAL INFORMATION
+- Active contributor to open-source Python projects
+- Regular attendee at tech meetups and conferences
+- Strong problem-solving and analytical skills
+- Excellent communication and teamwork abilities

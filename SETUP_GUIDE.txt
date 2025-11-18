@@ -1,0 +1,78 @@
+# 🚀 QUICK SETUP GUIDE
+
+## Prerequisites Checklist
+- [ ] XAMPP installed
+- [ ] Python 3.x installed
+- [ ] Web browser ready
+
+## 5-Minute Setup
+
+### 1️⃣ Copy Project
+Move `resume_matcher` folder to:
+```
+C:\xampp\htdocs\resume_matcher\
+```
+
+### 2️⃣ Start XAMPP
+Open XAMPP Control Panel and start:
+- ✅ Apache
+- ✅ MySQL
+
+### 3️⃣ Create Database
+1. Open browser: `http://localhost/phpmyadmin`
+2. Click "SQL" tab
+3. Copy all content from `database.sql`
+4. Paste and click "Go"
+
+### 4️⃣ Set Permissions
+Right-click `assets\uploads\` folder → Properties → Security → Give Full Control
+
+### 5️⃣ Access Application
+Open browser: `http://localhost/resume_matcher`
+
+## Demo Login
+```
+Email: admin@resumematcher.com
+Password: admin123
+```
+
+## First Use Workflow
+
+1. **Login** → Use demo credentials
+2. **Jobs** → Click "Jobs" → Add a new job posting
+3. **Analysis** → Upload resumes (PDF/DOC/TXT)
+4. **Reports** → View analytics and export CSV
+
+## Common Issues & Quick Fixes
+
+### ❌ Database connection failed
+→ Make sure MySQL is running in XAMPP
+
+### ❌ Python error
+→ Open `dashboard/analysis.php`, line 24:
+Change to: `$python_path = "C:\\Python39\\python.exe";`
+(Update to your Python path)
+
+### ❌ Upload fails
+→ Give write permissions to `assets/uploads/` folder
+
+### ❌ Charts not showing
+→ Check internet connection (Chart.js loads from CDN)
+
+## Need Help?
+📖 Read the full README.md for detailed instructions
+
+## Project Structure
+```
+resume_matcher/
+├── assets/          # CSS, JS, Images, Uploads
+├── dashboard/       # Main application pages
+├── includes/        # Helper files
+├── python/          # AI resume analyzer
+├── config.php       # Database config
+├── database.sql     # Database schema
+└── index.php        # Landing page
+```
+
+---
+✨ You're all set! Happy recruiting!

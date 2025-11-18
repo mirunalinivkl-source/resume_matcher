@@ -1,0 +1,11 @@
+[app]
+  # Replace with your app name after `flyctl launch` or fill manually
+  name = "resume-matcher"
+  # primary_region = "ams"
+
+[build]
+  image = ""
+
+[env]
+  # Set DB envs using `fly secrets set` when deploying
+  DB_DATABASE = "resume_matcher"
